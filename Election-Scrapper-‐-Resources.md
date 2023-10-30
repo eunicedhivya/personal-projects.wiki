@@ -1,3 +1,4 @@
 - https://myneta.info/
 - https://www.indiavotes.com/
 - https://github.com/tcpd/LokDhaba_JS/tree/master/LokdhabaApi/Maps/json
+- https://eci.gov.in/statistical-report/election-results/
